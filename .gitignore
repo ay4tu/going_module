@@ -1,0 +1,11 @@
+data/
+.venv/
+.claude/
+__pycache__/
+.pytest_cache/
+.coverage
+*.pyc
+
+# keep models/ tracked but skip the large checkpoints (commit only best_model.pth)
+models/*.pth
+!models/best_model.pth

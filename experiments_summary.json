@@ -1,0 +1,35 @@
+[
+  {
+    "run_name": "hu10_lr0.001",
+    "hidden_units": 10,
+    "lr": 0.001,
+    "epochs": 30,
+    "final_train_acc": 0.65234375,
+    "final_test_acc": 0.46496212121212127,
+    "best_test_acc": 0.5738636363636364,
+    "final_train_loss": 0.833952322602272,
+    "final_test_loss": 1.0148160060246785
+  },
+  {
+    "run_name": "hu10_lr0.0005",
+    "hidden_units": 10,
+    "lr": 0.0005,
+    "epochs": 30,
+    "final_train_acc": 0.6796875,
+    "final_test_acc": 0.4043560606060606,
+    "best_test_acc": 0.5331439393939394,
+    "final_train_loss": 0.754203662276268,
+    "final_test_loss": 1.0200693607330322
+  },
+  {
+    "run_name": "hu32_lr0.001",
+    "hidden_units": 32,
+    "lr": 0.001,
+    "epochs": 30,
+    "final_train_acc": 0.70703125,
+    "final_test_acc": 0.5160984848484849,
+    "best_test_acc": 0.6079545454545454,
+    "final_train_loss": 0.7851977348327637,
+    "final_test_loss": 1.1458455721537273
+  }
+]
